@@ -4,152 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#101827">
-<meta name="description" content="Personal GSEB Class 12 Commerce board preparation planner">
+<meta name="description" content="Vaibhav's Life — personal GSEB Class 12 Commerce study companion">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
-<title>Board Mission 2027</title>
+<title>Vaibhav's Life</title>
 <style>
-:root{--bg:#0b1220;--panel:#141f31;--panel2:#1b2940;--text:#f4f7fb;--muted:#a8b5c8;--line:#2b3a52;--green:#35c58b;--blue:#79a9ff;--amber:#ffc66d}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-header{padding:24px 18px 18px;background:linear-gradient(145deg,#172b45,#101827);border-bottom:1px solid var(--line)}
-.wrap{max-width:850px;margin:auto;padding:0 14px 36px}h1{font-size:25px;margin:0 0 5px}h2{font-size:18px;margin:0 0 12px}p{margin:5px 0;color:var(--muted)}.eyebrow{color:var(--green);font-weight:700;font-size:12px;letter-spacing:1px;text-transform:uppercase}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:18px}.stat,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:14px}.stat b{display:block;font-size:23px}.stat span{font-size:12px;color:var(--muted)}
-nav{display:flex;gap:7px;overflow:auto;padding:13px 0;position:sticky;top:0;background:var(--bg);z-index:5}
-nav button{white-space:nowrap;padding:9px 13px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
-nav button.active{background:var(--green);border-color:var(--green);color:#082016;font-weight:700}
-section{display:none}.active-section{display:block}.card{margin:10px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.muted{color:var(--muted);font-size:13px}
-.progress{height:9px;background:#26364d;border-radius:20px;overflow:hidden;margin:8px 0}.progress i{display:block;height:100%;background:var(--green);width:0}
-.subject{padding:12px 0;border-bottom:1px solid var(--line)}.subject:last-child{border:0}.subject input[type=range]{width:100%;accent-color:var(--green)}
-label{display:block;color:var(--muted);font-size:13px;margin:10px 0 5px}
-input,textarea,select{width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:#0e1929;color:var(--text);font:inherit}
-textarea{min-height:85px;resize:vertical}
-button,.btn{cursor:pointer}.primary{background:var(--green);color:#082016;border:0;font-weight:750;padding:12px 15px;border-radius:11px}
-.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:10px 13px;border-radius:10px}
-.task{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}.task input{width:19px;height:19px;accent-color:var(--green);margin-top:2px}
-table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:left;padding:9px 6px;border-bottom:1px solid var(--line)}th{color:var(--muted)}
-.phase{border-left:3px solid var(--green);padding:4px 0 4px 13px;margin:14px 0}.phase b{display:block}.pill{font-size:11px;color:var(--green);font-weight:700}
-.small{font-size:12px;color:var(--muted)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
-@media(min-width:650px){.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid2 .card{margin:0 0 12px}}
+:root{--bg:#0b1220;--panel:#121e30;--panel2:#18273d;--line:#263750;--text:#edf4ff;--muted:#a8b7ca;--mint:#42d6a0;--blue:#75a9ff;--gold:#f2c66d;--red:#ff8d8d}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(180deg,#101d32,#0b1220 45%);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}
+button,input,textarea,select{font:inherit}button{cursor:pointer}
+.wrap{max-width:1050px;margin:auto;padding:18px 16px 100px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0 22px}
+.brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:15px;background:linear-gradient(135deg,#42d6a0,#75a9ff);display:grid;place-items:center;color:#071525;font-weight:900;font-size:20px}
+h1{font-size:22px;margin:0;letter-spacing:-.4px}.sub{color:var(--muted);font-size:12px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:7px 11px;color:var(--muted);font-size:12px}
+.hero{background:linear-gradient(130deg,#1b3850,#17243a 70%);border:1px solid #2a4a61;border-radius:24px;padding:22px;margin-bottom:18px}
+.eyebrow{color:var(--mint);font-size:11px;letter-spacing:1.5px;font-weight:800;text-transform:uppercase}
+.hero h2{font-size:27px;line-height:1.15;margin:8px 0}.hero p{color:#c0d0e2;margin:6px 0 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.stat{background:#0e1a2b99;border:1px solid #38516a;border-radius:15px;padding:12px}.stat b{font-size:22px;display:block}.stat span{font-size:11px;color:var(--muted)}
+.section-title{display:flex;justify-content:space-between;align-items:end;margin:24px 2px 12px}.section-title h3{margin:0;font-size:18px}.section-title small{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.subject{background:var(--panel);border:1px solid var(--line);border-radius:19px;padding:15px;min-height:150px;position:relative;overflow:hidden}
+.subject:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;background:var(--glow,#42d6a0);opacity:.08;right:-28px;top:-30px}
+.subject-top{display:flex;align-items:center;gap:11px}.ico{width:42px;height:42px;border-radius:13px;background:var(--panel2);display:grid;place-items:center;font-size:21px}
+.subject h4{margin:0;font-size:16px}.subject small{color:var(--muted);font-size:11px}
+.progress{height:7px;background:#293b53;border-radius:99px;overflow:hidden;margin:15px 0 7px}.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--mint),var(--blue));width:0%;border-radius:99px}
+.prow{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
+.btn{border:0;background:var(--mint);color:#082016;font-weight:800;border-radius:12px;padding:11px 14px}
+.btn.secondary{background:#243750;color:var(--text);border:1px solid #38506d}.btn.ghost{background:transparent;color:var(--muted);border:1px solid var(--line)}
+.btn.small{padding:8px 10px;font-size:12px}.btn:disabled{opacity:.45;cursor:not-allowed}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:16px;margin:12px 0}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.muted{color:var(--muted)}.tiny{font-size:12px}.hidden{display:none!important}
+.tabs{display:flex;gap:8px;overflow:auto;padding:4px 0 12px}.tab{white-space:nowrap;background:#17263b;border:1px solid var(--line);color:var(--muted);border-radius:999px;padding:8px 12px;font-size:12px}.tab.active{background:var(--mint);color:#082016;border-color:var(--mint);font-weight:800}
+input,textarea,select{width:100%;background:#0c1727;color:var(--text);border:1px solid #344963;border-radius:12px;padding:12px;outline:none}
+textarea{min-height:95px;resize:vertical}.field{margin:10px 0}.field label{display:block;color:var(--muted);font-size:12px;margin:0 0 6px}
+.chapter{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:12px 0}.chapter:last-child{border:0}.chapter input{width:19px;height:19px;accent-color:var(--mint)}
+.chapter-name{flex:1}.chapter-name b{display:block;font-size:14px}.chapter-name small{color:var(--muted)}
+.badge{font-size:10px;border:1px solid #35516b;color:#b9cce0;padding:4px 7px;border-radius:999px}
+.bookbox{background:#0d1828;border:1px dashed #4b6684;border-radius:15px;padding:16px;text-align:center}
+.chatbubble{background:#1a2b42;border-radius:15px;padding:12px;margin:9px 0;white-space:pre-wrap}.chatbubble.user{background:#174638}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#0b1220ed;border-top:1px solid var(--line);padding:10px max(12px,env(safe-area-inset-right)) calc(10px + env(safe-area-inset-bottom));display:flex;justify-content:center;gap:8px;backdrop-filter:blur(14px);z-index:5}
+.bottom button{flex:1;max-width:220px;background:transparent;border:0;color:var(--muted);padding:7px;border-radius:12px;font-size:11px}.bottom button.active{background:#1b3047;color:var(--mint)}
+.notice{border-left:3px solid var(--gold);padding:10px 12px;background:#332c1b66;border-radius:8px;color:#f5dfac;font-size:12px}
+.viewer{width:100%;height:68vh;border:1px solid var(--line);border-radius:14px;background:#fff}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hero{padding:28px}.hero h2{font-size:34px}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-<div class="eyebrow">Your personal study command centre</div>
-<h1>Board Mission 2027</h1>
-<p>GSEB · Class 12 · Commerce · English medium</p>
-<div class="stats">
-<div class="stat"><b id="daysLeft">90</b><span>planned days left</span></div>
-<div class="stat"><b>6 hrs</b><span>daily study target</span></div>
-<div class="stat"><b id="overall">0%</b><span>overall progress</span></div>
-</div>
-</div></header>
 <div class="wrap">
-<nav>
-<button class="active" data-tab="dashboard">Dashboard</button>
-<button data-tab="subjects">Subjects</button>
-<button data-tab="timetable">Timetable</button>
-<button data-tab="daily">Daily log</button>
-<button data-tab="plan">90-day plan</button>
+<header><div class="brand"><div class="logo">V</div><div><h1>Vaibhav's Life</h1><div class="sub">GSEB · Class 12 Commerce · English Medium</div></div></div><span class="pill">90-Day Mission</span></header>
+<main id="app"></main>
+</div>
+<nav class="bottom">
+<button class="active" data-nav="home">⌂<br>Home</button>
+<button data-nav="books">▤<br>Books</button>
+<button data-nav="teacher">✦<br>AI Teacher</button>
+<button data-nav="progress">◷<br>Progress</button>
+<button data-nav="settings">⚙<br>Settings</button>
 </nav>
-<section id="dashboard" class="active-section">
-<div class="card">
-<div class="row"><h2>Preparation progress</h2><span class="pill" id="progressLabel">Just starting</span></div>
-<div class="progress"><i id="overallBar"></i></div>
-<p id="summary">Update your subject progress as you complete chapters.</p>
-</div>
-<div class="grid2">
-<div class="card"><h2>Today's checklist</h2><div id="dashTasks"></div><p class="small" id="taskCount">0 of 6 complete</p></div>
-<div class="card"><h2>Quick daily report</h2>
-<label for="quickDate">Date</label><input type="date" id="quickDate">
-<label for="quickHours">Study hours completed</label><input type="number" id="quickHours" min="0" max="24" step=".25" placeholder="e.g. 5">
-<label for="quickScore">Latest test score</label><input id="quickScore" placeholder="e.g. Accounts 35/50">
-<button class="primary" id="saveQuick" style="margin-top:12px;width:100%">Save today's log</button>
-</div></div>
-<div class="card"><h2>Important rule</h2><p>Learn the concept, read the textbook, write answers yourself, then test your memory. Do not count passive reading as completed study.</p></div>
-</section>
-<section id="subjects">
-<div class="card"><h2>Subject-wise chapter progress</h2><p>Set an approximate completion percentage for each subject. Replace it with chapter counts once you enter your textbook index.</p><div id="subjectList"></div></div>
-<div class="card"><h2>Add your chapter list</h2><p>Enter one chapter per line. You can mark each chapter complete.</p>
-<label>Choose subject</label><select id="chapterSubject"></select>
-<label>Chapter names (one per line)</label><textarea id="chapterInput" placeholder="Chapter 1&#10;Chapter 2&#10;Chapter 3"></textarea>
-<button class="primary" id="addChapters">Add chapters</button><div id="chapterLists"></div></div>
-</section>
-<section id="timetable">
-<div class="card"><h2>Daily timetable · 6 net study hours</h2><p>Suggested after-school timing. Shift the clock times around school, but keep the study duration.</p>
-<table><thead><tr><th>Time</th><th>Task</th><th>Duration</th></tr></thead><tbody>
-<tr><td>4:00–5:30 PM</td><td>Accounts / Statistics</td><td>90 min</td></tr>
-<tr><td>5:45–6:45 PM</td><td>Economics</td><td>60 min</td></tr>
-<tr><td>7:00–8:00 PM</td><td>SPCC / BA</td><td>60 min</td></tr>
-<tr><td>8:15–9:15 PM</td><td>English / Hindi</td><td>60 min</td></tr>
-<tr><td>9:30–10:30 PM</td><td>Weakest subject / practice</td><td>60 min</td></tr>
-<tr><td>10:30–11:00 PM</td><td>Recall and revision</td><td>30 min</td></tr>
-</tbody></table><p class="small">Take short breaks between sessions. Sleep adequately; do not sacrifice sleep to meet targets.</p></div>
-<div class="card"><h2>Weekly rotation</h2><table><thead><tr><th>Day</th><th>Main focus</th><th>Second focus</th></tr></thead><tbody>
-<tr><td>Monday</td><td>Accounts</td><td>Economics</td></tr><tr><td>Tuesday</td><td>Statistics</td><td>SPCC</td></tr><tr><td>Wednesday</td><td>Accounts</td><td>BA</td></tr><tr><td>Thursday</td><td>Statistics</td><td>Economics</td></tr><tr><td>Friday</td><td>Accounts</td><td>SPCC</td></tr><tr><td>Saturday</td><td>Statistics</td><td>BA</td></tr><tr><td>Sunday</td><td>Weekly test</td><td>Backlog + revision</td></tr>
-</tbody></table><p>Practise English and Hindi in short sessions throughout the week.</p></div>
-</section>
-<section id="daily">
-<div class="card"><h2>Daily study log</h2><label>Date</label><input type="date" id="logDate">
-<label>Actual study hours</label><input type="number" id="logHours" min="0" max="24" step=".25" placeholder="0">
-<label>Tasks completed</label><div id="logTasks"></div>
-<label>What did you complete? What is pending?</label><textarea id="logNotes" placeholder="Write subject, chapter, exercises completed and doubts..."></textarea>
-<label>Test score</label><input id="logTest" placeholder="Subject and marks">
-<div class="actions"><button class="primary" id="saveLog">Save daily report</button><button class="secondary" id="copyReport">Copy report</button></div>
-<p class="small" id="saveStatus" aria-live="polite"></p></div>
-<div class="card"><h2>Recent saved logs</h2><div id="history"></div></div>
-</section>
-<section id="plan">
-<div class="card"><h2>Your 90-day roadmap</h2>
-<div class="phase"><span class="pill">PHASE 1 · DAYS 1–45</span><b>8 Dec – 21 Jan · Syllabus completion</b><p>Map completed and pending chapters, learn remaining topics, solve textbook exercises and take weekly tests.</p></div>
-<div class="phase"><span class="pill">PHASE 2 · DAYS 46–65</span><b>22 Jan – 10 Feb · First revision</b><p>Revise every chapter, practise important questions, numerical problems, definitions and written answers.</p></div>
-<div class="phase"><span class="pill">PHASE 3 · DAYS 66–80</span><b>11 Feb – 25 Feb · Exam practice</b><p>Attempt timed papers, review mistakes, improve presentation and strengthen weak chapters.</p></div>
-<div class="phase"><span class="pill">PHASE 4 · DAYS 81–90</span><b>26 Feb – 7 Mar · Final revision</b><p>Revise formulas, key points and mistakes. Prioritise sleep and calm, timed practice.</p></div>
-<p class="small">This is a provisional planning window, not a confirmed GSEB examination timetable. Adjust it when the official schedule is available.</p></div>
-<div class="card"><h2>Backup and restore</h2><p>Your data is stored on this device/browser. Export a backup regularly, especially before changing phones or browsers.</p><div class="actions"><button class="primary" id="exportData">Export backup</button><label class="secondary" style="display:inline-block">Import backup<input type="file" id="importData" accept="application/json" style="display:none"></label><button class="secondary" id="resetData">Reset all app data</button></div></div>
-</section>
-<footer>Board Mission 2027 · Personal study planner · Your progress stays in this browser unless you export it.</footer>
-</div>
-<script>
-const SUBJECTS=["Accounts","Statistics","Economics","English","Hindi","SPCC","BA"];
-const TASKS=["Main subject chapter study","Economics chapter / revision","SPCC or BA chapter study","English or Hindi practice","Written textbook questions","Daily recall and self-test"];
-const KEY="boardMission2027_v1";
-const blank=()=>({progress:Object.fromEntries(SUBJECTS.map(s=>[s,0])),chapters:Object.fromEntries(SUBJECTS.map(s=>[s,[]])),logs:[],today:{date:"2026-12-08",hours:"",score:"",tasks:Array(6).fill(false),notes:""}});
-let data=load();
-function load(){try{return {...blank(),...JSON.parse(localStorage.getItem(KEY)||"{}")}}catch(e){return blank()}}
-function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
-function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-function overall(){return Math.round(SUBJECTS.reduce((a,s)=>a+(+data.progress[s]||0),0)/SUBJECTS.length)}
-function render(){
- const pct=overall();document.getElementById("overall").textContent=pct+"%";document.getElementById("overallBar").style.width=pct+"%";
- document.getElementById("progressLabel").textContent=pct===0?"Just starting":pct<40?"Building foundations":pct<80?"Good progress":"Near completion";
- document.getElementById("summary").textContent=pct+"% average progress across your seven subjects.";
- const start=new Date("2026-12-08T00:00:00"),end=new Date("2027-03-08T00:00:00"),now=new Date();now.setHours(0,0,0,0);
- document.getElementById("daysLeft").textContent=Math.max(0,Math.ceil((end-now)/86400000));
- document.getElementById("subjectList").innerHTML=SUBJECTS.map(s=>`<div class="subject"><div class="row"><b>${s}</b><b>${+data.progress[s]||0}%</b></div><input aria-label="${s} progress" type="range" min="0" max="100" step="5" value="${+data.progress[s]||0}" data-progress="${s}"></div>`).join("");
- document.querySelectorAll("[data-progress]").forEach(el=>el.oninput=()=>{data.progress[el.dataset.progress]=+el.value;save()});
- const taskHtml=(arr,where)=>TASKS.map((t,i)=>`<label class="task"><input type="checkbox" data-task="${where}" data-index="${i}" ${arr[i]?"checked":""}><span>${t}</span></label>`).join("");
- document.getElementById("dashTasks").innerHTML=taskHtml(data.today.tasks,"today");
- document.getElementById("logTasks").innerHTML=taskHtml(data.today.tasks,"today");
- document.getElementById("taskCount").textContent=data.today.tasks.filter(Boolean).length+" of 6 complete";
- document.querySelectorAll("[data-task]").forEach(el=>el.onchange=()=>{data.today.tasks[+el.dataset.index]=el.checked;save()});
- document.getElementById("chapterSubject").innerHTML=SUBJECTS.map(s=>`<option>${s}</option>`).join("");
- document.getElementById("chapterLists").innerHTML=SUBJECTS.map(s=>{let ch=data.chapters[s]||[];return ch.length?`<div class="subject"><b>${s}</b>${ch.map((c,i)=>`<label class="task"><input type="checkbox" data-chapter="${s}" data-ci="${i}" ${c.done?"checked":""}><span style="${c.done?"text-decoration:line-through;color:var(--muted)":""}">${esc(c.name)}</span></label>`).join("")}</div>`:""}).join("");
- document.querySelectorAll("[data-chapter]").forEach(el=>el.onchange=()=>{data.chapters[el.dataset.chapter][+el.dataset.ci].done=el.checked;let ch=data.chapters[el.dataset.chapter];data.progress[el.dataset.chapter]=ch.length?Math.round(ch.filter(x=>x.done).length/ch.length*100):0;save()});
- document.getElementById("history").innerHTML=data.logs.slice(-7).reverse().map(l=>`<div class="subject"><b>${esc(l.date)}</b><p>${esc(l.hours)} hours · ${esc(l.score||"No test score")} · ${l.tasks.filter(Boolean).length}/6 tasks</p><p>${esc(l.notes||"")}</p></div>`).join("")||"<p>No reports saved yet.</p>";
-}
-function fillToday(){let t=data.today;for(let [id,key] of [["quickDate","date"],["logDate","date"],["quickHours","hours"],["logHours","hours"],["quickScore","score"],["logTest","score"],["logNotes","notes"]])document.getElementById(id).value=t[key]??""}
-function collect(){data.today.date=document.getElementById("logDate").value||document.getElementById("quickDate").value;data.today.hours=document.getElementById("logHours").value||document.getElementById("quickHours").value;data.today.score=document.getElementById("logTest").value||document.getElementById("quickScore").value;data.today.notes=document.getElementById("logNotes").value}
-function saveLog(){collect();data.logs.push(JSON.parse(JSON.stringify(data.today)));data.logs=data.logs.slice(-100);save();document.getElementById("saveStatus").textContent="Daily report saved on this device."}
-document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("active",x===b));document.querySelectorAll("section").forEach(x=>x.classList.toggle("active-section",x.id===b.dataset.tab))});
-document.getElementById("addChapters").onclick=()=>{let s=document.getElementById("chapterSubject").value,lines=document.getElementById("chapterInput").value.split("\n").map(x=>x.trim()).filter(Boolean);data.chapters[s]=[...(data.chapters[s]||[]),...lines.map(name=>({name,done:false}))];document.getElementById("chapterInput").value="";save()};
-document.getElementById("saveLog").onclick=saveLog;
-document.getElementById("saveQuick").onclick=()=>{document.getElementById("logDate").value=document.getElementById("quickDate").value;document.getElementById("logHours").value=document.getElementById("quickHours").value;document.getElementById("logTest").value=document.getElementById("quickScore").value;saveLog()};
-document.getElementById("copyReport").onclick=async()=>{collect();let r=`Class 12 Daily Report\nDate: ${data.today.date}\nHours: ${data.today.hours}\nTasks: ${data.today.tasks.filter(Boolean).length}/6\nScore: ${data.today.score}\nNotes: ${data.today.notes}`;try{await navigator.clipboard.writeText(r);document.getElementById("saveStatus").textContent="Report copied."}catch(e){document.getElementById("saveStatus").textContent=r}};
-document.getElementById("exportData").onclick=()=>{let a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:"application/json"}));a.href=u;a.download="board-mission-backup.json";a.click();URL.revokeObjectURL(u)};
-document.getElementById("importData").onchange=async e=>{try{data={...blank(),...JSON.parse(await e.target.files[0].text())};save();fillToday();alert("Backup restored.")}catch(err){alert("Could not read that backup file.")}};
-document.getElementById("resetData").onclick=()=>{if(confirm("Delete all saved progress on this device? Export a backup first if needed.")){data=blank();save();fillToday()}};
-if("serviceWorker" in navigator && location.protocol.startsWith("http"))navigator.serviceWorker.register("./sw.js").catch(()=>{});
-fillToday();render();
-</script>
+<script src="app.js"></script>
 </body></html>

@@ -1,12 +1,11 @@
 {
-  "name": "Board Mission 2027 - GSEB Class 12",
-  "short_name": "Board Mission",
+  "name": "Vaibhav's Life",
+  "short_name": "Vaibhav's Life",
   "start_url": "./",
-  "scope": "./",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101827",
-  "description": "Personal GSEB Class 12 Commerce study planner",
+  "description": "GSEB Class 12 Commerce study companion",
   "icons": [
     {
       "src": "icon.svg",

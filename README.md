@@ -1,33 +1,30 @@
-# Board Mission 2027 — GSEB Class 12 Commerce
+# Vaibhav's Life — updated GSEB Class 12 Commerce PWA
 
-A lightweight installable Progressive Web App (PWA) for your personal board preparation.
+## What's included
+- Renamed app: Vaibhav's Life
+- Seven separate subject sections: Accounts, Statistics, Economics, BA, English, Hindi, SPCC
+- Advanced subject pages for the four main subjects; simpler sections for English, Hindi and SPCC
+- Per-subject chapter checklist and question-count tracker
+- Separate progress reports on dashboard and Progress page
+- Local PDF import and viewing (PDFs are stored in this browser/device using IndexedDB)
+- Hinglish + detailed step-by-step AI-teacher preferences displayed in the app
+- Backup/export and restore for study progress
+- PWA install and basic offline shell
 
-## Included
-- Seven subjects: Accounts, Statistics, Economics, English, Hindi, SPCC and BA
-- Subject progress sliders
-- Add and tick off textbook chapters
-- Daily timetable and weekly subject rotation
-- Daily task checklist, hours, notes and test-score log
-- 90-day roadmap
-- Local backup export/import
-- Offline caching after the first successful load
+## Important limitations
+1. This package does not contain the textbook PDFs. Upload each PDF from your phone into its matching subject section. The PDFs are large; putting them in GitHub can exceed GitHub's per-file limit. They are stored locally in the browser on this device.
+2. The AI Teacher interface is prepared but live AI answers are disabled until a secure backend endpoint is connected. Never put an AI provider secret/API key in `app.js` or any public GitHub file. The backend should accept a subject, user question, language=`Hinglish`, style=`Detailed step-by-step`, and relevant textbook context, then return the answer.
+3. Chapter titles are not pre-filled because the uploaded PDFs are scanned/large and chapter structure should be verified from the actual book. Add exact chapter names from your textbook in each section.
+4. Progress and imported PDFs are local to this browser. Export progress backup regularly. The JSON backup does not include the PDFs.
 
-## Important
-This is a study planner, not an official GSEB syllabus source. Chapter lists and progress percentages start empty/zero. Add chapter names from your own current textbooks. The 8 Dec 2026–7 Mar 2027 roadmap is provisional; confirm the official board timetable and adjust the plan when published.
+## Deploy update to the existing GitHub Pages site
+1. Extract this ZIP on your phone.
+2. Open the existing GitHub repository `board-mission-2027`.
+3. Upload and replace `index.html`, `app.js`, `manifest.webmanifest`, `sw.js`, and `icon.svg` at the repository root.
+4. Commit the changes.
+5. Open repository Settings → Pages and confirm branch `main` and folder `/ (root)`.
+6. Open `https://artedittzz.github.io/board-mission-2027/` in Chrome. If the old version remains, refresh after a minute or clear only the site's cached files.
+7. If already installed, open the site again; Chrome may offer an app update. If not, use Chrome menu → Install app.
 
-## Install on Android home screen
-A PWA must be served from an HTTPS website (or localhost) for installation and offline features. Opening `index.html` directly from Downloads is not enough.
-
-### Simple free route: GitHub Pages
-1. On a computer or phone browser, sign in to GitHub and create a new **public** repository, e.g. `board-mission-2027`.
-2. Upload all four app files: `index.html`, `manifest.webmanifest`, `sw.js`, `icon.svg`.
-3. In the repository, open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/ (root)`, then Save.
-5. Wait for GitHub Pages to publish the HTTPS site. Open the published URL in Chrome on your Android phone.
-6. In Chrome, tap **⋮ → Install app** or **Add to Home screen** and confirm.
-7. Launch it from the new home-screen icon.
-
-You can also host the same files on another HTTPS static host. Do not share your personal progress backup publicly.
-
-## Data and privacy
-Progress is stored in browser local storage on the device. It is not automatically synced to ChatGPT or another phone. Use **90-day plan → Export backup** regularly. Import that JSON backup to restore progress on the same or another device.
+## Add your PDFs
+Inside each subject choose Textbook PDF → choose PDF file(s) → Save selected PDF(s). For Accounts and Statistics add Part 1 and Part 2 in the same subject section. Add Economics and BA in their respective sections.
